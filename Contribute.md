@@ -1,83 +1,82 @@
-## Como contribuir com este projeto?
+## How to contribute with this project?
 
-A seguir a descrição detalhada do passo-a-passo para contribuir com este projeto:
+Please follow the steps above:
 
-**1. Faça o _fork_ do projeto em <https://github.com/Dirack/Shellinclude/fork>**
+**1. _fork_ the project in <https://github.com/Dirack/vfsa/fork>**
 
-Este projeto é de código aberto e distribuído sob a lincença GPL3. Ao fazer o fork você automaticamente
-concorda com os termos dispostos nesta Licença de uso.
+This is an open source project, distributed above GPL3 License. If you fork it, you automatically
+agree with the terms disposed in this License.
 
-**2. Crie uma _branch_ para sua modificação.**
+**2. Create a _branch_ for your new feature.**
 
-Use um nome de branch claro e com contexto. Exemplo, 'feature/saidaProgramaMorseEmJSON' é melhor que
+Use  a clear branch name with context. Example, 'feature/parseOutputProgramMorseinJSON' is better than
 'feature/morse'.
 
-Adicione cabeçalhos aos seus códigos fonte ou modifique os cabeçalhos já existentes seguindo o template
-abaixo:
+Add headers in your source code or modify the existent ones following the template bellow:
 
 ```sh
 #!/bin/bash
 #
-# nomeDoPrograma (Shell Script)
+# programName (Shell Script)
 #
-# Dependências: -lynx. Utilize 'sudo apt-get install lynx' para instalar.
+# Dependencies: -lynx. Use 'sudo apt-get install lynx' to install.
 #
-# Objetivo: Baixar arquivos SConstruct da página do MADAGASCAR para a pasta atual
-# no formato correto do SConstruct.
+# Purpose: Download SConstruct files from MADAGASCAR website.
 # 
 # Site: http://www.dirackslouge.online
 #
-# Versão 1.0
+# Version 1.0
 #
-# Programador: Rodolfo A. C. Neves 30/06/2019
+# Programer: Rodolfo A. C. Neves 30/06/2019
 # 
-# Email (Manutenção): rodolfo_profissional@hotmail.com
+# Email (Maintenance): rodolfo_profissional@hotmail.com
 # 
-# Licença: GPL-3.0 <https://www.gnu.org/licenses/gpl-3.0.txt>.
+# License: GPL-3.0 <https://www.gnu.org/licenses/gpl-3.0.txt>.
 ```
 
-**3. Faça o _commit_ com uma mensagem clara (título de no máximo 50 caracteres e dois parágrafos de texto).**
+**3. Do a clear _commit_ message (50 characters title and two paragraphs of text body).**
 
-O histórico de commits é tão importante para este repositório quanto o conteúdo de suas modificações. O padrão
-Aqui utilizado é de mensagens de commit com o título de no máximo 50 caracteres e um a dois parágrafos descrevendo cada modificação. _Pull Requests_ com histórico de commits insuficiente serão rejeitados.
-Faça referências a outros commits e issues se for necessário.
+The commit history is so important as the source file content and feature. The standard commit message used
+in this repository has a maximum of 50 characters title and two paragraphs describing your modification.
+_Pull Requests_ with insufficient commit history will be rejected.
+If needed, use commit reference to other commits and issues inside your commit message.
 
-Se a modificação for muito pequena (como o valor de uma variável, ou uma linha de código) o commit poderá ter
-apenas o título da mensagem de commit. Porém, para modificações mais significativas os commits devem ter
-título e mensagens como descrito no parágrafo anterior.
+If the modification is too small (such as a variable value or one code line) the commit message
+could have only a title. However, for meaningful modifications, the commits should have title and message as
+described above.  
 
-Evite comentar o código para explicar a lógica de suas modificações, isto pode ser feito
-nas mensagens de commit mais extensivamente. Se a sua explicação for muito longa (mais de dois parágrafos),
-é melhor dividir as alterações em mais commits com mensagens mais claras e curtas.
+It is recommended _to avoid_ explanation of the logic of your modification in the source file with comments.
+this can be done with clear commit messages extensively. If your explanation is too long
+(more then two paragraphs), it is better to separate this modifications in two or more 
+commits with clearer and shorter commit messages.
 
-Utilize nomes de variáveis e funções claros e com contexto, em camelCase para funções
-e caixa alta para variáveis.
-Exemplo, 'ARQUIVO_TEMP' é melhor que 'TMP', ou 'NOME_USUARIO' é melhor que 'NOME'.
-E 'formataNomeDiretorio' é melhor que 'fmtdir'.
+Use clear variable and function names with context, in _camelCase_ format preferably. 
+Example for variables, 'temporaryFiles' is better than 'tmp', or 'username' is better than just 'name'.
+And for functions, 'formatDirectoryName' is better than 'fmtdir'.
 
-A seguir um exemplo de commit padronizado:
+An example of a standardized commit bellow:
 
 ```
-Programa morse - enviar email pelo terminal
+Program morse - Send email from bash terminal
 
-Morse utiliza o sendemail para enviar emails através do terminal. Sua
-interface é baseada em Dialog, um programa que gera caixas de diálogo
-interativas na tela do terminal.
+Morse uses 'sendemail' to send emails throughout a shell terminal. Its
+interface is based on 'Dialog', a program that generates iterative dialog
+boxes in the shell terminal screen.
 ```
 
-**4. Faça o _Push_ das suas modificações no seu repositório.**
+**4. _Push_ your modifications in your repository.**
 
-Basta utilizar o comando a seguir:
+Use the command bellow to push:
 
 ```sh
 ~$ git push origin master
 ```
 
-**5. Crie um novo _Pull Request_ com uma descrição clara de suas modificações.**
+**5. Do a _Pull Request_ with a clear description of your modifications.**
 
-O seu Pull Request deve ter uma descrição mais detalhada das modificações e do propósito delas,
-utilize imagens e trechos de código para detalhar a sua contribuição sempre que possível.
+Your Pull Request should have a clear and detailed description of your modifications
+and their purpose, use images and code snippets to detail your contribution.
 
-Acrescentar exemplos de uso e testes ao seu Pull Request aumenta a probabilidade de aceitação.
-Não esqueça de documentar estes testes e exemplos em arquivos README e agrupá-los em um diretório
-separado.
+It is fairly recommended to add usage examples and tests in your Pull Request to increase the
+probability of acceptance. Do not forget to document this examples and tests with README files
+and to join then in a separated directory in your Pull Request. 
