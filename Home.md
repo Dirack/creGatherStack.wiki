@@ -2,7 +2,10 @@
 
 ![CRE stacked section](https://github.com/Dirack/creGatherInterpolation/blob/master/images/hugeStackedSection.jpeg)
 
-The image above is a CRE stacked section **TO DO**
+The image above is a brute CRE stacked section obtained after CRE Gather Stacking workflow. CRE gahters
+are used to build the stacked section without _a priori_ knowledge of the macrovelocity model and without
+previous velocity analisys. And the can be used in inversion algorithms in order to obtain the velocity
+model, that can include vary laterally.
 
 ### Releases
 
