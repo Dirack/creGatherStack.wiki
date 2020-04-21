@@ -1,4 +1,4 @@
-# Welcome to the creGatherInterpolation wiki!
+# Welcome to the creGatherStack wiki!
 
 ![CRE stacked section](https://github.com/Dirack/creGatherInterpolation/blob/master/images/hugeStackedSection.jpeg)
 
