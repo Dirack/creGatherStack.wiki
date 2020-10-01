@@ -1,6 +1,6 @@
 * [HOME](https://github.com/Dirack/creGatherStack/wiki)
-* [What is VFSA?](https://github.com/Dirack/creGatherStack/wiki/Very-Fast-Simulated-Anneling-(VFSA))
-* [What is non-hyperbolic CRS?](https://github.com/Dirack/creGatherStack/wiki/Non-hyperbolic-CRS)
+* [What is CRE?](https://github.com/Dirack/creGatherStack/wiki/cre)
+* [What is PEF interpolation?](https://github.com/Dirack/creGatherStack/wiki/PEFinterpolation)
 * [Release history](https://github.com/Dirack/creGatherStack/wiki/Release-history)
 * [Contribute](https://github.com/Dirack/creGatherStack/wiki/Contribute)
 * [Sugestions and bug report](https://github.com/Dirack/creGatherStack/wiki/Sugestions-and-bug-report)
