@@ -26,7 +26,7 @@
 - Use explicit dependency to avoid building errors Resolve [#44](https://github.com/Dirack/vfsa/issues/44) [35aa3c9](https://github.com/Dirack/vfsa/commit/35aa3c9)
 - Allow experiments SConstructs to receive parameters from the command line [6edd9ef](https://github.com/Dirack/vfsa/commit/6edd9ef)
 
-## [v1.0.0-beta.1](https://github.com/Dirack/vfsa/releases/tag/v1.0-beta.1) (Stable) - 2020-09-12
+## [v1.0.0-beta.1](https://github.com/Dirack/vfsa/releases/tag/v1.0-beta.1) (Beta) - 2020-09-12
 
 ### Added
 
@@ -41,6 +41,28 @@
 - Avoid CMP coordinate to get out of of model bounds correct bug [#38](https://github.com/Dirack/vfsa/issues/38) [3f6b469](3f6b469) [72ed7c1](72ed7c1)
 
 - Avoid segmentation fault in sfvfsacrsnh, correct bug [#39](https://github.com/Dirack/vfsa/issues/39) [ed9043d](ed9043d)
+
+## [v0.1.2-alpha.1](https://github.com/Dirack/vfsa/releases/tag/v0.1.2-alpha.1) (Development) - 2020-04-27
+
+Test the Non-hyperbolic CRS stacking #26 d20c1c1994d96d51906de389c495276f6ceb0fe6
+
+Test of the CRE stacking SConstruct #26 1a0e76511984e5720489822baa6ed5d8bf7c7641
+
+## [v0.1.1-alpha.1](https://github.com/Dirack/vfsa/releases/tag/v0.1.2-alpha.1) (Development) - 2020-04-27
+
+## [v0.1.0-alpha.1](https://github.com/Dirack/vfsa/releases/tag/v0.1.2-alpha.1) (Development) - 2020-03-03
+
+Gaussian reflector Kirchoff modeling aff870d069c8e070d084cdbe8b047371b7aba0f5
+
+repeat VFSA process more than once 14fcbdfda7693a0d1174b647d68ff167f584e947
+
+Data cube interpolation to increase m sampling 8d9a44fe9e594983eb57c64000a5189b77fb3a40
+
+Calculate CRE trajectory given RNIP and BETA sfcretrajec 8b54e9472f665733747826ccab13a6a66c616bdb
+
+Build CRE Gather 2872fddbbfc80b884875621293720bcc9f72b097
+
+
 
 * v1.0-beta.1 (Beta - In progress)
   * Beta version.
