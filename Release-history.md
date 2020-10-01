@@ -26,21 +26,21 @@
 - Use explicit dependency to avoid building errors Resolve [#44](https://github.com/Dirack/vfsa/issues/44) [35aa3c9](https://github.com/Dirack/vfsa/commit/35aa3c9)
 - Allow experiments SConstructs to receive parameters from the command line [6edd9ef](https://github.com/Dirack/vfsa/commit/6edd9ef)
 
-## [v1.0.0-beta.1](https://github.com/Dirack/vfsa/releases/tag/v1.0-beta.1) (Stable) - 2020-02-25
+## [v1.0.0-beta.1](https://github.com/Dirack/vfsa/releases/tag/v1.0-beta.1) (Stable) - 2020-09-12
 
 ### Added
 
-- New usage example: Multi-layer model, in pull request [#42](https://github.com/Dirack/vfsa/issues/42) Resolve [#37](https://github.com/Dirack/vfsa/issues/37) (https://github.com/Dirack/vfsa/commit/cf1568e)
+- New usage example: Multi-layer model, in pull request [#42](https://github.com/Dirack/vfsa/issues/42) Resolve [#37](https://github.com/Dirack/vfsa/issues/37) [cf1568e](https://github.com/Dirack/vfsa/commit/cf1568e)
 
 ## Removed
 
-- Remove pefInterpolation example Resolve [#45](https://github.com/Dirack/vfsa/issues/45) (c095796)
+- Remove pefInterpolation example Resolve [#45](https://github.com/Dirack/vfsa/issues/45) [c095796](c095796)
 
 ## Fixed
 
-- Avoid CMP coordinate to get out of of model bounds correct bug [#38](https://github.com/Dirack/vfsa/issues/38) (3f6b469) (72ed7c1)
+- Avoid CMP coordinate to get out of of model bounds correct bug [#38](https://github.com/Dirack/vfsa/issues/38) [3f6b469](3f6b469) [72ed7c1](72ed7c1)
 
-- Avoid segmentation fault in sfvfsacrsnh, correct bug [#39](https://github.com/Dirack/vfsa/issues/39) (ed9043d)
+- Avoid segmentation fault in sfvfsacrsnh, correct bug [#39](https://github.com/Dirack/vfsa/issues/39) [ed9043d](ed9043d)
 
 * v1.0-beta.1 (Beta - In progress)
   * Beta version.
