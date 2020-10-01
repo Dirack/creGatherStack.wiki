@@ -7,13 +7,17 @@
 
 ## RELEASED
 
-## [v2.0](https://github.com/Dirack/vfsa/releases/tag/v2.0) (Stable) - 2020-02-24
+## [v2.0](https://github.com/Dirack/vfsa/releases/tag/v2.0) (Stable) - 2020-09-21
 
 ### Added
 
-- Test vfsa with a multi-layer model Resolve [#6](https://github.com/Dirack/vfsa/issues/6) [9a4cf4b](https://github.com/Dirack/vfsa/commit/9a4cf4b)
+- Travis CI test  [43a01fe](https://github.com/Dirack/vfsa/commit/43a01fe)
 - Travis CI automatic test Resolve [#8](https://github.com/Dirack/vfsa/issues/8) [43a58c3](https://github.com/Dirack/vfsa/commit/43a58c3)
-- Configure Dockerfile to build new version package [64f2bac](https://github.com/Dirack/vfsa/commit/64f2bac)
+- Remove old recipes Resolve #43 (44d8eb9d97b811fea7748249ee7947003772587f)
+- Define aperture=20 for sfgetcregather Resolve #49 (feb03c1ca3632d671400a0e6fb3047a5f4dd32f1)
+- Merge pull request #50 from Dirack/hotfix/issue/49 405199d5e844e773b2572c23989b235f36e3bc68
+- Merge pull request #51 from Dirack/feature/issue/44 35aa3c92767c9cc9a6731cd85b1410403b4302ca
+- [TEST] Convert ARGUMENT.get(nhi) to int 6edd9ef88869bf6c9f20a6531dcc607adb252d77
 
 ## [v1.0.0](https://github.com/Dirack/vfsa/releases/tag/v1.0) (Stable) - 2020-02-25
 
