@@ -26,28 +26,21 @@
 - Use explicit dependency to avoid building errors Resolve [#44](https://github.com/Dirack/vfsa/issues/44) [35aa3c9](https://github.com/Dirack/vfsa/commit/35aa3c9)
 - Allow experiments SConstructs to receive parameters from the command line [6edd9ef](https://github.com/Dirack/vfsa/commit/6edd9ef)
 
-## [v1.0.0](https://github.com/Dirack/vfsa/releases/tag/v1.0) (Stable) - 2020-02-25
+## [v1.0.0-beta.1](https://github.com/Dirack/vfsa/releases/tag/v1.0-beta.1) (Stable) - 2020-02-25
 
 ### Added
 
-- New usage example: Multi-layer model Merge pull request #42 from Dirack/feature/issue/37 cf1568e14438846cd7ba64c3bc3ca448f2a2c178
+- New usage example: Multi-layer model, in pull request [#42](https://github.com/Dirack/vfsa/issues/42) Resolve [#37](https://github.com/Dirack/vfsa/issues/37) (https://github.com/Dirack/vfsa/commit/cf1568e)
 
 ## Removed
 
-- Remove pefInterpolation example #45 c09579656af28be39c87a057aa523fec1e5358fe
+- Remove pefInterpolation example Resolve [#45](https://github.com/Dirack/vfsa/issues/45) (c095796)
 
 ## Fixed
 
-- Merge branch 'hotfix/issue/38' into feature/issue/37 To avoid CMP coordinate to get out of of model bounds, stack only 108
-CMPs 3f6b469cb41f4628b983d70445f7deda7eb08444
+- Avoid CMP coordinate to get out of of model bounds correct bug [#38](https://github.com/Dirack/vfsa/issues/38) (3f6b469) (72ed7c1)
 
-Put zeroed traces in the CRE gather when out of bounds Resolve #38 72ed7c1a063bb890b41f0265a2a3adec5f49bfff
-Stores the maximum CMP coordinate of the model in a variable mMax in
-the program 'MgetcreGather.c' and check if the CMP coordinate is out
-of the bounds of the model. Put zero values in the sample of this
-trace.
-
-Correct bug referenced in issue #39 ed9043db5c266570887b628ad52c51c027ea168f
+- Avoid segmentation fault in sfvfsacrsnh, correct bug [#39](https://github.com/Dirack/vfsa/issues/39) (ed9043d)
 
 * v1.0-beta.1 (Beta - In progress)
   * Beta version.
