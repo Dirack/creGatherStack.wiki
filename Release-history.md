@@ -21,10 +21,10 @@
 
 - Travis CI test  [43a01fe](https://github.com/Dirack/vfsa/commit/43a01fe)
 - Travis CI automatic test Resolve [#8](https://github.com/Dirack/vfsa/issues/8) [43a58c3](https://github.com/Dirack/vfsa/commit/43a58c3)
-- Establish kimodel.py and pefInterpolation.py as dependencies Resolve [#43](https://github.com/Dirack/vfsa/issues/43) (44d8eb9)
-- Define aperture=20 for sfgetcregather and correct bug Resolve [#49](https://github.com/Dirack/vfsa/issues/49) (feb03c1) (405199d)
-- Use explicity dependency to avoid building errors Resolve [#44] 35aa3c92767c9cc9a6731cd85b1410403b4302ca
-- Allow experiments SConstructs to receive parameters from command line (6edd9ef)
+- Establish kimodel.py and pefInterpolation.py as dependencies Resolve [#43](https://github.com/Dirack/vfsa/issues/43) [44d8eb9](https://github.com/Dirack/vfsa/commit/44d8eb9)
+- Define aperture=20 for sfgetcregather and correct bug Resolve [#49](https://github.com/Dirack/vfsa/issues/49) [feb03c1](https://github.com/Dirack/vfsa/commit/feb03c1) [405199d](https://github.com/Dirack/vfsa/commit/405199d)
+- Use explicit dependency to avoid building errors Resolve [#44] [35aa3c9](https://github.com/Dirack/vfsa/commit/35aa3c9)
+- Allow experiments SConstructs to receive parameters from the command line [6edd9ef](https://github.com/Dirack/vfsa/commit/6edd9ef)
 
 ## [v1.0.0](https://github.com/Dirack/vfsa/releases/tag/v1.0) (Stable) - 2020-02-25
 
