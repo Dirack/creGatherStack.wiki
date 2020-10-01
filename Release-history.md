@@ -1,18 +1,9 @@
 
 ## :warning: This page is in maintenance :warning:
 
-
-
-
-
-
-
-
-
-
 ## UNRELEASED - Contribute with the next version
 
-## [v1.1.2](https://github.com/Dirack/vfsa/compare/v1.1.1...develop/1.1.2) - 2020-04-27
+## [v1.1.2](https://github.com/Dirack/vfsa/compare/v2.0...develop/2.1) - 2020-04-27
 
 ### Added
 
