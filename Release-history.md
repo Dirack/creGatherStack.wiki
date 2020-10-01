@@ -3,17 +3,11 @@
 
 ## UNRELEASED - Contribute with the next version
 
-## [v1.1.2](https://github.com/Dirack/vfsa/compare/v2.0...develop/2.1) - 2020-04-27
-
-### Added
-
-- This changelog file.
-- Badges from shields.io of the Madagascar version and of this package release version [73693ed](https://github.com/Dirack/vfsa/commit/73693ed)
-- Reproducible paper explaining Kirchoff modeling Resolve [#13](https://github.com/Dirack/vfsa/issues/13) [a27f1b0](https://github.com/Dirack/vfsa/commit/a27f1b0)
+## [v2.1](https://github.com/Dirack/vfsa/compare/v2.0...develop/2.1) - 2020-09-21
 
 ## RELEASED
 
-## [v1.1.1](https://github.com/Dirack/vfsa/releases/tag/v1.1.1) (Stable) - 2020-02-24
+## [v2.0](https://github.com/Dirack/vfsa/releases/tag/v2.0) (Stable) - 2020-02-24
 
 ### Added
 
