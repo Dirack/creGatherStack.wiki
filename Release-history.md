@@ -30,9 +30,24 @@
 
 ### Added
 
-- Usage example of sfvfsacrsnh and sfnhcrssurf [d56f81b](https://github.com/Dirack/vfsa/commit/d56f81b)
-- Add programs sfvfsacrsnh and sfnhcrssurf [4143d34](https://github.com/Dirack/vfsa/commit/4143d34)
-- Added to the [Madasgacar package](https://github.com/ahay/src/tree/master/user/dirack)
+- New usage example: Multi-layer model Merge pull request #42 from Dirack/feature/issue/37 cf1568e14438846cd7ba64c3bc3ca448f2a2c178
+
+## Removed
+
+- Remove pefInterpolation example #45 c09579656af28be39c87a057aa523fec1e5358fe
+
+## Fixed
+
+- Merge branch 'hotfix/issue/38' into feature/issue/37 To avoid CMP coordinate to get out of of model bounds, stack only 108
+CMPs 3f6b469cb41f4628b983d70445f7deda7eb08444
+
+Put zeroed traces in the CRE gather when out of bounds Resolve #38 72ed7c1a063bb890b41f0265a2a3adec5f49bfff
+Stores the maximum CMP coordinate of the model in a variable mMax in
+the program 'MgetcreGather.c' and check if the CMP coordinate is out
+of the bounds of the model. Put zero values in the sample of this
+trace.
+
+Correct bug referenced in issue #39 ed9043db5c266570887b628ad52c51c027ea168f
 
 * v1.0-beta.1 (Beta - In progress)
   * Beta version.
