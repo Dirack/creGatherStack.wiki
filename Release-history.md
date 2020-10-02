@@ -52,33 +52,26 @@ Test of the CRE stacking SConstruct #26 1a0e76511984e5720489822baa6ed5d8bf7c7641
 
 ## [v0.1.0-alpha.1](https://github.com/Dirack/vfsa/releases/tag/v0.1.2-alpha.1) (Development) - 2020-03-03
 
-Gaussian reflector Kirchoff modeling aff870d069c8e070d084cdbe8b047371b7aba0f5
+## Added
 
-repeat VFSA process more than once 14fcbdfda7693a0d1174b647d68ff167f584e947
+- Gaussian reflector Kirchoff modeling (aff870d)
 
-Data cube interpolation to increase m sampling 8d9a44fe9e594983eb57c64000a5189b77fb3a40
+- zero offset CRS parameters optimization with VFSA (14fcbdf)
 
-Calculate CRE trajectory given RNIP and BETA sfcretrajec 8b54e9472f665733747826ccab13a6a66c616bdb
+- PEF interpolation of the data cube to increase CMP sampling (8d9a44f)
 
-Build CRE Gather sfgetcregather 2872fddbbfc80b884875621293720bcc9f72b097
+- Program _sfcretrajec_ to calculate CRE trajectory for RNIP and BETA (8b54e94)
 
-Build CRE traveltime curve sfgetcretimecurve da8b919068c3658c0aba25e93fb370bbc332af40
+- Program _sfgetcregather_ to build the CRE Gather (2872fdd)
 
-CRE stack and VFSA bug correction sfcrestack 5c4e63378f113441d582b53e838a964a9c8824dd
+- Program _sfgetcretimecurve_ to build the CRE traveltime curve (da8b919)
 
-Bug alpha bounds in Mcretrajec.c 699f1695f1a3d5397bd5e30912b51c29f78de15d
+- Program _sfcrestack_ to CRE stacking (5c4e633)
 
-Jupyter Notebook review, Kirchhoff modeling 40ac3513383059c3acf1d02846b791c08ef90eed
+- Jupyter Notebook of the Kirchhoff modeling step (40ac351)
 
-Scratch of reproducible paper for modeling step 494faf2cf91c2ec57607b81f73f6d2b8f2aa8d76
+- Scratch of a reproducible paper for modeling step (494faf2)
 
+## Fixed
 
-* v1.0-beta.1 (Beta - In progress)
-  * Beta version.
-  * Get zero offset CRS parameters RN, RNIP and BETA with [vfsa](https://github.com/Dirack/vfsa) programs.
-  * Interpolate the data cube to increase sampling to allow CRE gathers building with Predictive Adaptive Error Filters (PEF).
-  * Stacking process in the CRE Gather domain.
-  * Correct bug in Mcrestack.c, definition of stack aperture with the _aperture_ input parameter and check if the aperture is minor than the number of offsets available (referenced in [issue#17](https://github.com/Dirack/creGatherInterpolation/issues/17))
-  
-* [v0.1-beta.1](https://github.com/Dirack/creGatherInterpolation/releases/tag/v0.1-beta.1) - (Instable)
-
+- Correct bug in alpha parameter bounds in the program Mcretrajec.c (699f169)
