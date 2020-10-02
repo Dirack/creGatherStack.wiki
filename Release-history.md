@@ -33,19 +33,23 @@
 
 ## [v0.1.2-alpha.1](https://github.com/Dirack/vfsa/releases/tag/v0.1.2-alpha.1) (Development) - 2020-04-27
 
-Test the Non-hyperbolic CRS stacking [#26](https://github.com/Dirack/vfsa/issues/26) [](https://github.com/Dirack/vfsa/commit/d20c1c1994d96d51906de389c495276f6ceb0fe6)
+- Test CRE stacking with CDS condition applied to the Non-hyperbolic CRS approximation [#26](https://github.com/Dirack/vfsa/issues/26) [d20c1c1](https://github.com/Dirack/vfsa/commit/d20c1c1)
 
-Test of the CRE stacking SConstruct #26 [](https://github.com/Dirack/vfsa/commit/1a0e76511984e5720489822baa6ed5d8bf7c7641)
-
-Delete useless examples Resolve [#34](https://github.com/Dirack/vfsa/issues/34) [](https://github.com/Dirack/vfsa/commit/0fe314e801fcbab167287046be62de61398b2e95)
+- Test of the CRE stacking using CRE traveltime approximation [#26](https://github.com/Dirack/vfsa/issues/26) [1a0e765](https://github.com/Dirack/vfsa/commit/1a0e765)
 
 ## [v0.1.1-alpha.1](https://github.com/Dirack/vfsa/releases/tag/v0.1.2-alpha.1) (Development) - 2020-04-27
 
-Resolve test on issue [#3](https://github.com/Dirack/vfsa/issues/3) [](https://github.com/Dirack/vfsa/commit/4ad17bb6abe3980572a3c42003a5ee1d19403459)
+## Added
 
-Recipes Interpolation process done twice [#9](https://github.com/Dirack/vfsa/issues/9) [](https://github.com/Dirack/vfsa/commit/73a38c0d9565744e28e9f4de99646ac7c907265e)
+- CRE stacking with CDS condition (RNIP=RN) in non-hyperbolic traveltime approximation [#3](https://github.com/Dirack/vfsa/issues/3) [4ad17bb](https://github.com/Dirack/vfsa/commit/4ad17bb)
 
-Remove vfsa programs from package Resolve [#22](https://github.com/Dirack/vfsa/issues/22) [](https://github.com/Dirack/vfsa/commit/d2f9ddf8aef76df72ecf5d217564019a656290e2)
+- Define functions in creStack.py to modeling and interpolation steps [#9](https://github.com/Dirack/vfsa/issues/9) [73a38c0](https://github.com/Dirack/vfsa/commit/73a38c0)
+
+## Removed
+
+- Delete useless usage examples Resolve [#34](https://github.com/Dirack/vfsa/issues/34) [0fe314e](https://github.com/Dirack/vfsa/commit/0fe314e)
+
+- Remove vfsa programs from package, establish them as a dependency Resolve [#22](https://github.com/Dirack/vfsa/issues/22) [d2f9ddf](https://github.com/Dirack/vfsa/commit/d2f9ddf)
 
 ## [v0.1.0-alpha.1](https://github.com/Dirack/vfsa/releases/tag/v0.1.2-alpha.1) (Development) - 2020-03-03
 
