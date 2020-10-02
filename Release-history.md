@@ -1,14 +1,3 @@
-
-## :warning: This page is in maintenance :warning:
-
-![Under maintenance](https://existentialist-addi.000webhostapp.com/maintenance.jpeg)
-
-## :warning: This page is in maintenance :warning:
-
-
-***
-
-
 ## UNRELEASED - Contribute with the next version
 
 ## [v2.1](https://github.com/Dirack/vfsa/compare/v2.0...develop/2.1) - 2020-09-21
@@ -44,19 +33,19 @@
 
 ## [v0.1.2-alpha.1](https://github.com/Dirack/vfsa/releases/tag/v0.1.2-alpha.1) (Development) - 2020-04-27
 
-Test the Non-hyperbolic CRS stacking #26 d20c1c1994d96d51906de389c495276f6ceb0fe6
+Test the Non-hyperbolic CRS stacking [#26](https://github.com/Dirack/vfsa/issues/26) [](https://github.com/Dirack/vfsa/commit/d20c1c1994d96d51906de389c495276f6ceb0fe6)
 
-Test of the CRE stacking SConstruct #26 1a0e76511984e5720489822baa6ed5d8bf7c7641
+Test of the CRE stacking SConstruct #26 [](https://github.com/Dirack/vfsa/commit/1a0e76511984e5720489822baa6ed5d8bf7c7641)
 
-Delete useless examples Resolve #34 0fe314e801fcbab167287046be62de61398b2e95
+Delete useless examples Resolve [#34](https://github.com/Dirack/vfsa/issues/34) [](https://github.com/Dirack/vfsa/commit/0fe314e801fcbab167287046be62de61398b2e95)
 
 ## [v0.1.1-alpha.1](https://github.com/Dirack/vfsa/releases/tag/v0.1.2-alpha.1) (Development) - 2020-04-27
 
-Resolve test on issue #3 4ad17bb6abe3980572a3c42003a5ee1d19403459
+Resolve test on issue [#3](https://github.com/Dirack/vfsa/issues/3) [](https://github.com/Dirack/vfsa/commit/4ad17bb6abe3980572a3c42003a5ee1d19403459)
 
-Recipes Interpolation process done twice #9 73a38c0d9565744e28e9f4de99646ac7c907265e
+Recipes Interpolation process done twice [#9](https://github.com/Dirack/vfsa/issues/9) [](https://github.com/Dirack/vfsa/commit/73a38c0d9565744e28e9f4de99646ac7c907265e)
 
-Remove vfsa programs from package Resolve #22 d2f9ddf8aef76df72ecf5d217564019a656290e2
+Remove vfsa programs from package Resolve [#22](https://github.com/Dirack/vfsa/issues/22) [](https://github.com/Dirack/vfsa/commit/d2f9ddf8aef76df72ecf5d217564019a656290e2)
 
 ## [v0.1.0-alpha.1](https://github.com/Dirack/vfsa/releases/tag/v0.1.2-alpha.1) (Development) - 2020-03-03
 
