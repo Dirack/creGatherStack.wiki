@@ -31,13 +31,13 @@
 
 - Avoid segmentation fault in sfvfsacrsnh, correct bug [#39](https://github.com/Dirack/vfsa/issues/39) [ed9043d](https://github.com/Dirack/vfsa/commit/ed9043d)
 
-## [v0.1.2-alpha.1](https://github.com/Dirack/vfsa/releases/tag/v0.1.2-alpha.1) (Development) - 2020-04-27
+## [v0.1.2-alpha.1](https://github.com/Dirack/vfsa/releases/tag/v0.1.2-alpha.1) (Development) - 2020-09-12
 
 - Test CRE stacking with CDS condition applied to the Non-hyperbolic CRS approximation [#26](https://github.com/Dirack/vfsa/issues/26) [d20c1c1](https://github.com/Dirack/vfsa/commit/d20c1c1)
 
 - Test of the CRE stacking using CRE traveltime approximation [#26](https://github.com/Dirack/vfsa/issues/26) [1a0e765](https://github.com/Dirack/vfsa/commit/1a0e765)
 
-## [v0.1.1-alpha.1](https://github.com/Dirack/vfsa/releases/tag/v0.1.2-alpha.1) (Development) - 2020-04-27
+## [v0.1.1-alpha.1](https://github.com/Dirack/vfsa/releases/tag/v0.1.2-alpha.1) (Development) - 2020-04-21
 
 ## Added
 
@@ -51,7 +51,7 @@
 
 - Remove vfsa programs from package, establish them as a dependency Resolve [#22](https://github.com/Dirack/vfsa/issues/22) [d2f9ddf](https://github.com/Dirack/vfsa/commit/d2f9ddf)
 
-## [v0.1.0-alpha.1](https://github.com/Dirack/vfsa/releases/tag/v0.1.2-alpha.1) (Development) - 2020-03-03
+## [v0.1.0-alpha.1](https://github.com/Dirack/vfsa/releases/tag/v0.1.2-alpha.1) (Development) - 2020-04-21
 
 ## Added
 
