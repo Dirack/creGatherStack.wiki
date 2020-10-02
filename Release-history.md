@@ -60,8 +60,17 @@ Data cube interpolation to increase m sampling 8d9a44fe9e594983eb57c64000a5189b7
 
 Calculate CRE trajectory given RNIP and BETA sfcretrajec 8b54e9472f665733747826ccab13a6a66c616bdb
 
-Build CRE Gather 2872fddbbfc80b884875621293720bcc9f72b097
+Build CRE Gather sfgetcregather 2872fddbbfc80b884875621293720bcc9f72b097
 
+Build CRE traveltime curve sfgetcretimecurve da8b919068c3658c0aba25e93fb370bbc332af40
+
+CRE stack and VFSA bug correction sfcrestack 5c4e63378f113441d582b53e838a964a9c8824dd
+
+Bug alpha bounds in Mcretrajec.c 699f1695f1a3d5397bd5e30912b51c29f78de15d
+
+Jupyter Notebook review, Kirchhoff modeling 40ac3513383059c3acf1d02846b791c08ef90eed
+
+Scratch of reproducible paper for modeling step 494faf2cf91c2ec57607b81f73f6d2b8f2aa8d76
 
 
 * v1.0-beta.1 (Beta - In progress)
