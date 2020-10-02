@@ -34,13 +34,13 @@
 
 ## Removed
 
-- Remove pefInterpolation example Resolve [#45](https://github.com/Dirack/vfsa/issues/45) [c095796](c095796)
+- Remove pefInterpolation example Resolve [#45](https://github.com/Dirack/vfsa/issues/45) [c095796](https://github.com/Dirack/vfsa/commit/c095796)
 
 ## Fixed
 
-- Avoid CMP coordinate to get out of of model bounds correct bug [#38](https://github.com/Dirack/vfsa/issues/38) [3f6b469](3f6b469) [72ed7c1](72ed7c1)
+- Avoid CMP coordinate to get out of of model bounds correct bug [#38](https://github.com/Dirack/vfsa/issues/38) [3f6b469](https://github.com/Dirack/vfsa/commit/3f6b469) [72ed7c1](72ed7c1)
 
-- Avoid segmentation fault in sfvfsacrsnh, correct bug [#39](https://github.com/Dirack/vfsa/issues/39) [ed9043d](ed9043d)
+- Avoid segmentation fault in sfvfsacrsnh, correct bug [#39](https://github.com/Dirack/vfsa/issues/39) [ed9043d](https://github.com/Dirack/vfsa/commit/ed9043d)
 
 ## [v0.1.2-alpha.1](https://github.com/Dirack/vfsa/releases/tag/v0.1.2-alpha.1) (Development) - 2020-04-27
 
@@ -54,24 +54,24 @@ Test of the CRE stacking SConstruct #26 1a0e76511984e5720489822baa6ed5d8bf7c7641
 
 ## Added
 
-- Gaussian reflector Kirchoff modeling (aff870d)
+- Gaussian reflector Kirchoff modeling [aff870d](https://github.com/Dirack/vfsa/commit/aff870d)
 
-- zero offset CRS parameters optimization with VFSA (14fcbdf)
+- zero offset CRS parameters optimization with VFSA [14fcbdf](https://github.com/Dirack/vfsa/commit/14fcbdf)
 
-- PEF interpolation of the data cube to increase CMP sampling (8d9a44f)
+- PEF interpolation of the data cube to increase CMP sampling [8d9a44f](https://github.com/Dirack/vfsa/commit/8d9a44f)
 
-- Program _sfcretrajec_ to calculate CRE trajectory for RNIP and BETA (8b54e94)
+- Program _sfcretrajec_ to calculate CRE trajectory for RNIP and BETA [8b54e94](https://github.com/Dirack/vfsa/commit/8b54e94)
 
-- Program _sfgetcregather_ to build the CRE Gather (2872fdd)
+- Program _sfgetcregather_ to build the CRE Gather [2872fdd](https://github.com/Dirack/vfsa/commit/2872fdd)
 
-- Program _sfgetcretimecurve_ to build the CRE traveltime curve (da8b919)
+- Program _sfgetcretimecurve_ to build the CRE traveltime curve [da8b919](https://github.com/Dirack/vfsa/commit/da8b919)
 
-- Program _sfcrestack_ to CRE stacking (5c4e633)
+- Program _sfcrestack_ to CRE stacking [5c4e633](https://github.com/Dirack/vfsa/commit/5c4e633)
 
-- Jupyter Notebook of the Kirchhoff modeling step (40ac351)
+- Jupyter Notebook of the Kirchhoff modeling step [40ac351](https://github.com/Dirack/vfsa/commit/40ac351)
 
-- Scratch of a reproducible paper for modeling step (494faf2)
+- Scratch of a reproducible paper for modeling step [494faf2](https://github.com/Dirack/vfsa/commit/494faf2)
 
 ## Fixed
 
-- Correct bug in alpha parameter bounds in the program Mcretrajec.c (699f169)
+- Correct bug in alpha parameter bounds in the program Mcretrajec.c [699f169](https://github.com/Dirack/vfsa/commit/699f169)
