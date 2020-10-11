@@ -1,10 +1,31 @@
 ## UNRELEASED - Contribute with the next version
 
-## [v2.1](https://github.com/Dirack/creGatherStack/compare/v2.0...develop/2.1) - 2020-09-21
+## [v2.1](https://github.com/Dirack/creGatherStack/compare/v2.1...develop/2.2) - 2020-10-11
+
+***
 
 ## RELEASED
 
-## [v2.0](https://github.com/Dirack/creGatherStack/releases/tag/v2.0) (Stable) - 2020-09-21
+## [v2.1.0-beta.1](https://github.com/Dirack/creGatherStack/releases/tag/v2.1.0-beta.1) (Beta) - 2020-09-21
+
+## Added
+
+- New program rnip2vmrs to estimate VRMS from RNIP values Resolve #54 (25136ea) (6a7b0c9)
+
+- Merge branch 'feature/issue/55' of github.com:Dirack/creGatherStack i… dec0f3d4559005afa9ed3fb46f1dadc3eb251182
+
+Use sfrnip2vrms program in all experiments #55 e031436cb2e5bd1ea7d257a724db526e4ac54013
+
+Move test Shell Script to TDD directory 39eace3f3654e0e1c2ee504135e1e2df3f7f220f
+
+## Changed
+
+-[CHA] Update README with references to changelog
+
+There is no need to update releases in README file. Just make
+a reference on it to CHANGELOG or wiki. 475e67969625bf8390d11c363e52b250a6987688
+
+## [v2.0.0](https://github.com/Dirack/creGatherStack/releases/tag/v2.0) (Stable) - 2020-09-21
 
 ### Added
 
