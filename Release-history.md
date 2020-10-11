@@ -1,28 +1,28 @@
 ## UNRELEASED - Contribute with the next version
 
-## [v2.1](https://github.com/Dirack/creGatherStack/compare/v2.1...develop/2.2) - 2020-10-11
+## [v2.1](https://github.com/Dirack/creGatherStack/compare/v2.1.0-beta.1...develop/2.2) - 2020-10-11
 
 ***
 
 ## RELEASED
 
-## [v2.1.0-beta.1](https://github.com/Dirack/creGatherStack/releases/tag/v2.1.0-beta.1) (Beta) - 2020-09-21
+## [v2.1.0-beta.1](https://github.com/Dirack/creGatherStack/releases/tag/v2.1.0-beta.1) (Beta) - 2020-10-11
 
 ## Added
 
-- New program rnip2vmrs to estimate VRMS from RNIP values Resolve #54 (25136ea) (6a7b0c9)
+- New program rnip2vmrs to estimate VRMS from RNIP values Resolve #54 [25136ea](https://github.com/Dirack/creGatherStack/commit/25136ea) [6a7b0c9](https://github.com/Dirack/creGatherStack/commit/6a7b0c9)
 
-- Use sfrnip2vrms program in all experiments #55 e031436cb2e5bd1ea7d257a724db526e4ac54013
+- Use sfrnip2vrms program in all experiments #55 [e031436](https://github.com/Dirack/creGatherStack/commit/e031436)
 
 ## Modified
 
-- CRE Gather stack is now a function of creGatherStack.py recipe, and allow CDS option Resolve #59 (af9c8db)
+- CRE Gather stack is now a function of creGatherStack.py recipe, and allow CDS option Resolve #59 [af9c8db](https://github.com/Dirack/creGatherStack/commit/af9c8db)
 
-- Unit test directory: TDD directory (39eace3)
+- Unit test directory: TDD directory [39eace3](https://github.com/Dirack/creGatherStack/commit/39eace3)
 
 ## Changed
 
-- Update README with references to the changelog and wiki instead of the release history section (475e679)
+- Update README with references to the changelog and wiki instead of the release history section [475e679](https://github.com/Dirack/creGatherStack/commit/475e679)
 
 ## [v2.0.0](https://github.com/Dirack/creGatherStack/releases/tag/v2.0) (Stable) - 2020-09-21
 
