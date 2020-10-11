@@ -12,18 +12,17 @@
 
 - New program rnip2vmrs to estimate VRMS from RNIP values Resolve #54 (25136ea) (6a7b0c9)
 
-- Merge branch 'feature/issue/55' of github.com:Dirack/creGatherStack i… dec0f3d4559005afa9ed3fb46f1dadc3eb251182
+- Use sfrnip2vrms program in all experiments #55 e031436cb2e5bd1ea7d257a724db526e4ac54013
 
-Use sfrnip2vrms program in all experiments #55 e031436cb2e5bd1ea7d257a724db526e4ac54013
+## Modified
 
-Move test Shell Script to TDD directory 39eace3f3654e0e1c2ee504135e1e2df3f7f220f
+- CRE Gather stack is now a function of creGatherStack.py recipe, and allow CDS option Resolve #59 (af9c8db)
+
+- Unit test directory: TDD directory (39eace3)
 
 ## Changed
 
--[CHA] Update README with references to changelog
-
-There is no need to update releases in README file. Just make
-a reference on it to CHANGELOG or wiki. 475e67969625bf8390d11c363e52b250a6987688
+- Update README with references to the changelog and wiki instead of the release history section (475e679)
 
 ## [v2.0.0](https://github.com/Dirack/creGatherStack/releases/tag/v2.0) (Stable) - 2020-09-21
 
